@@ -69,11 +69,11 @@
             "id": 1390248,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T21:18:48Z",
-            "open_issues": 535,
+            "last_commit": "2026-12-02T07:31:06Z",
+            "open_issues": 547,
             "owner": "saltstack",
             "repo": "salt",
-            "stars": 15774,
+            "stars": 15781,
             "topics": [
               "cloud",
               "cloud-management",
@@ -235,7 +235,7 @@
             "open_issues": 24,
             "owner": "a8m",
             "repo": "golang-cheat-sheet",
-            "stars": 8836,
+            "stars": 8834,
             "topics": [
               "cheat-sheets",
               "cheatsheet",
@@ -434,10 +434,10 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-11-29T17:09:44Z",
-                "open_issues": 112,
+                "open_issues": 116,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190970,
+                "stars": 191069,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -474,7 +474,7 @@
                 "open_issues": 197,
                 "owner": "alebcay",
                 "repo": "awesome-shell",
-                "stars": 38049,
+                "stars": 38057,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -509,7 +509,7 @@
                     "open_issues": 14,
                     "owner": "awesome-lists",
                     "repo": "awesome-bash",
-                    "stars": 10228,
+                    "stars": 10230,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -701,7 +701,7 @@
                 "open_issues": 7,
                 "owner": "DrkSephy",
                 "repo": "es6-cheatsheet",
-                "stars": 13280,
+                "stars": 13281,
                 "topics": [
                   "cheatsheet",
                   "es6-javascript",
@@ -837,7 +837,7 @@
             "open_issues": 7,
             "owner": "DrkSephy",
             "repo": "es6-cheatsheet",
-            "stars": 13280,
+            "stars": 13281,
             "topics": [
               "cheatsheet",
               "es6-javascript",
@@ -1222,7 +1222,7 @@
                 "open_issues": 51,
                 "owner": "tiimgreen",
                 "repo": "github-cheat-sheet",
-                "stars": 60717,
+                "stars": 60743,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1292,7 +1292,7 @@
             "open_issues": 0,
             "owner": "arslanbilal",
             "repo": "git-cheat-sheet",
-            "stars": 7498,
+            "stars": 7499,
             "topics": [
               "cheatsheet",
               "git",
@@ -1318,7 +1318,7 @@
             "open_issues": 8,
             "owner": "0nn0",
             "repo": "terminal-mac-cheatsheet",
-            "stars": 7439,
+            "stars": 7438,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:09.898Z"
@@ -1545,7 +1545,7 @@
             "open_issues": 12,
             "owner": "kailashahirwar",
             "repo": "cheatsheets-ai",
-            "stars": 15441,
+            "stars": 15442,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -1574,7 +1574,7 @@
             "open_issues": 29,
             "owner": "ai",
             "repo": "easings.net",
-            "stars": 8735,
+            "stars": 8734,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:09.898Z"
@@ -1696,7 +1696,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:53:54.148Z",
+    "last_updated": "2026-12-02T13:08:46.546Z",
     "original_repository_info": {
       "archived": false,
       "description": ":beers: awesome cheatsheet",
@@ -1708,7 +1708,7 @@
       "open_issues": 15,
       "owner": "detailyang",
       "repo": "awesome-cheatsheet",
-      "stars": 8709,
+      "stars": 8710,
       "topics": [
         "awesome",
         "cheatsheet"
